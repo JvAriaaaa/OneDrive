@@ -1,0 +1,73 @@
+body{  
+    background-color: #201e1e;
+    font-family: Arial, sans-serif; color: rgb(255, 255, 255);
+    margin: 0px;
+    padding: 20px;
+    font-size: larger
+}
+
+#titulo-principal {
+    background-image: url(../img/baixados.webp);
+    background-size: cover;
+    color: rgb(255, 255, 255);
+    padding: 100px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #fffdfd;
+    margin-top: 20px;
+    text-align: center;
+   
+}
+
+.titulo1 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+.titulo2 {
+    color: #dddddd;
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 2px solid #000000;
+    padding: 20px;
+    margin-top: 20px;
+    
+}
+
+.rodape {
+    background-color: #333333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: italic;
+}
+
+li {
+    color: #ffffff;
+    margin-top: 10px;
+    font-size: larger;
+}
+
+.card {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.lista {
+    background-color: #333333;
+    color: white;
+    padding: 0px;
+    margin-top: 30px;
+    border-radius: 10px;
+    margin-left: 200px;
+    
+
+}

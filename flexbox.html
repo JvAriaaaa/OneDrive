@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/flexbox.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Oficina Mente Vazia</h1>
+    <p>Mente vazia, Oficina Do Diabo</p>
+</header>
+
+<section class="grid-cards">
+
+    <nav class="menu">
+
+        <div class="lego">
+            <strong>Devweb</strong>
+        </div>
+
+        <div class="links">
+            <a href="#">home</a>
+            <a href="#info_cursos">cursos</a>
+            <a href="#produtos">produtos</a>
+            <a href="#">contato</a>
+        </div>
+
+    </nav>
+
+</section>
+
+<main class="containers">
+
+    <div class="card">
+        <h3>Injeção Eletronica</h3>
+        <p>Sistema de alimentação de combustível e gerenciamento eletrônico do motor de um veículo automotor</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+    <div class="card">
+        <h3>Turbina</h3>
+        <p>Unidade que converte a energia cinética do gás em trabalho mecânico</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+    <div class="card">
+        <h3>Escapamento</h3>
+        <p>Sistema que remove os gases de combustão do motor</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+    <div class="card">
+        <h3>Filtro De Ar</h3>
+        <p>Responsável pela filtragem do ar que entra no motor</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+    <div class="card">
+        <h3>Pneus</h3>
+        <p>Responsável pela aderência e conforto do veículo</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+    <div class="card">
+        <h3>Adereços</h3>
+        <p>Deixe sua lasanha decorada</p>
+        <button class="card button">Saiba Mais</button>
+    </div>
+
+</main>
+
+<section class="info" id="info_cursos">
+
+    <div class="info-texto">
+
+        <h2>Por que devo realizar os cursos do jao?</h2>
+
+        <p class="info-p">
+            Se você é um entusiasta de carros e deseja aprender mais sobre o mundo automotivo, nossos cursos são a
+            escolha perfeita para você. Nossos cursos abrangem uma variedade de tópicos relacionados a carros,
+            desde manutenção básica até técnicas avançadas de tuning e personalização.
+        </p>
+
+        <p class="info-p">
+            Aulas são práticas e voltadas para o desenvolvimento de projetos reais.
+        </p>
+
+        <button class="card button">Conhecer o Curso</button>
+
+    </div>
+
+    <div class="tunning">
+        <img src="img/tuning.jpg"
+            alt="Imagem ilustrativa do curso de Flexbox"
+            width="600"
+            height="400">
+    </div>
+
+</section>
+
+<section id="produtos">
+
+    <h1 class="prodh1"><strong>Produtos em Destaque</strong></h1>
+
+    <div class="produtos" id="injecao">
+
+        <div class="produto-card">
+
+            <span class="badge">NOVO</span>
+            <span class="favorite">❤️</span>
+
+            <img src="img/ft500-fueltech-modulo-de-injecao-com-chicote-de-3-mts-D_NQ_NP_361121-MLB20702227012_052016-F.jpg"
+                alt="Produto 1"
+                class="img"
+                width="350"
+                height="200">
+
+            <h3>Fueltech FT500</h3>
+
+            <p class="prodp">
+                Injeção Eletronica de Alta Performance
+            </p>
+
+            <button class="botao">Comprar</button>
+
+        </div>
+
+        <div class="produto-card">
+
+            <span class="badge">NOVO</span>
+            <span class="favorite">❤️</span>
+
+            <img src="img/fueltech-22-anniversary-sale_7_45d2d0a6-698e-4107-96e4-2cb7b74e5136.webp"
+                alt="Produto 2"
+                class="img"
+                width="250"
+                height="200">
+
+            <h3>Fueltech FT450</h3>
+
+            <p class="prodp">
+                Injeção Eletronica de Alta Performance
+            </p>
+
+            <button class="botao">Comprar</button>
+
+        </div>
+
+        <div class="produto-card">
+
+            <span class="badge">NOVO</span>
+            <span class="favorite">❤️</span>
+
+            <img src="img/ft400_11_2_20160110150606.webp"
+                alt="Produto 3"
+                class="img"
+                width="250"
+                height="200">
+
+            <h3>Fueltech FT400</h3>
+
+            <p>Injeção Eletronica de Alta Performance</p>
+
+            <button class="botao">Comprar</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CHAT -->
+
+<div class="chat">
+    💬
+</div>
+
+<!-- FORMULÁRIO -->
+
+<form action="" method="post">
+
+    <h1>Formulário de Contato</h1>
+
+    <fieldset>
+
+        <legend><strong>Dados Pessoais</strong></legend>
+
+        <label for="nome">Nome:</label>
+        <input
+            type="text"
+            id="nome"
+            name="userName"
+            placeholder="digite seu nome"
+            required>
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="userEmail"
+            placeholder="Exemplo@gmail.com"
+            required>
+
+        <br><br>
+
+        <label for="numero">Numero:</label>
+        <input
+            type="tel"
+            id="numero"
+            name="number"
+            required>
+
+        <br><br>
+
+        <label for="password">Senha:</label>
+        <input
+            type="password"
+            id="password"
+            name="userPassword"
+            placeholder="Min. 8 caracteres"
+            minlength="8"
+            required>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend><strong>Sexo</strong></legend>
+
+        <input type="radio" id="masculino" name="genero" value="M">
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="feminino" name="genero" value="F">
+        <label for="feminino">Feminino</label>
+
+        <input type="radio" id="outro" name="genero" value="O">
+        <label for="outro">Outro</label>
+
+        <br><br>
+
+        <select name="cidade" id="cidade">
+            <option value="rio_de_janeiro">Rio de Janeiro</option>
+            <option value="sao_paulo">São Paulo</option>
+            <option value="belo_horizonte">Belo Horizonte</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" id="termos" name="termos" required>
+        <label for="termos">
+            Declaro que aceito os termos e condições
+        </label>
+
+        <br><br>
+
+        <button class="buttonform">Enviar Dados</button>
+
+    </fieldset>
+
+</form>
+
+<footer>
+    <p>&copy; 2026 Portal do Jao. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

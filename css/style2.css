@@ -1,0 +1,47 @@
+body {
+    background-color: #fdcece; 
+    font-family: fantasy;
+
+}
+h1 {
+    
+    color: #ff00d4;
+    margin-top: 50px;
+
+}
+p {
+    
+    color: #2b422f;
+    font-size: 18px;
+    margin-top: 20px;
+
+}
+ol {
+   
+    color: #490202;
+    font-size: 18px;
+
+}
+
+ul {
+    
+    color: #490202;
+    font-size: 18px;
+    margin-top: 20px;
+
+}
+table {
+    
+    width: 50%;
+    border-collapse: collapse;
+    font-size: 18px;
+    margin-top: 20px;
+    
+}
+th, td {
+    
+    border: 1px solid #ff87b5; 
+    font-family: monospace;
+    margin-top: 20px;
+
+}

@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #5e75c0;
+    margin: 0;
+    padding: 20px;
+}
+
+
+h1 {
+    color: #0954c5;
+}
+
+p {
+    color: #333;
+    font-size: 18px;
+}
+
+button {
+    background-color: blueviolet;
+    color: white
+    padding 10px 20px
+    border none
+    border-radius 5px
+    cursor pointer;
+
+}  
+table {
+    width: 80%;
+    border-collapse: collapse;
+} th, td {
+    border: 1px solid #000000;
+    padding: 8px;
+}
+th {
+    background-color: #135153;
+    text-align: left;
+}
+ main {
+    background-color: #728ad8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
